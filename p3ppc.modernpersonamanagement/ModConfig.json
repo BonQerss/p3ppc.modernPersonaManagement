@@ -1,0 +1,20 @@
+{
+  "ModId": "p3ppc.modernPersonaManagement",
+  "ModName": "Modern Persona Management",
+  "ModAuthor": "NORADEX",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Lets you sort your Personas and learned skills from the Persona menu.",
+  "ModDll": "p3ppc.modernPersonaManagement.dll",
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ModDependencies": [
+    "reloaded.sharedlib.hooks",
+    "p3ppc.InputLibrary",
+    "Reloaded.Memory.SigScan.ReloadedII"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p3p.exe"
+  ]
+}

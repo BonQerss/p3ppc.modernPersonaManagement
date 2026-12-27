@@ -20,6 +20,6 @@
     <PackageReference Include="Reloaded.SharedLib.Hooks" Version="1.9.0" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\p3ppc.InputLibrary\p3ppc.InputLibrary.Interfaces\p3ppc.InputLibrary.Interfaces.csproj" />
+    <PackageReference Include="p3ppc.InputLibrary.Interfaces" Version="2.0.0" />
   </ItemGroup>
 </Project>

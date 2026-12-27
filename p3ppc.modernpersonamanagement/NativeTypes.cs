@@ -5,26 +5,19 @@ namespace p3ppc.modernPersonaManagement;
 internal static class NativeConstants
 {
     internal const int PersonaCount = 12;
-    internal const int PersonaRecordSize = 0x34;
-    internal const int PersonaListState = 6;
     internal const int SkillInfoState = 9;
     internal const int MaleProtagonist = 1;
-    internal const int PersonaSkillsDisplayInfoOffset = 0xA8;
-    internal const int PersonaDisplaySkillSize = 0x0C;
 }
 
-[StructLayout(LayoutKind.Explicit, Size = NativeConstants.PersonaRecordSize)]
+[StructLayout(LayoutKind.Explicit, Size = 0x34)]
 internal unsafe struct PersonaRecord
 {
-    [FieldOffset(0x00)] public byte IsRegistered;
-    [FieldOffset(0x02)] public short PersonaId;
     [FieldOffset(0x0C)] public fixed ushort Skills[8];
 }
 
 [StructLayout(LayoutKind.Explicit)]
 internal unsafe struct PersonaMenu
 {
-
     [FieldOffset(0x38)] public fixed short PersonaSlots[NativeConstants.PersonaCount];
     [FieldOffset(0x50)] public short PersonaCount;
     [FieldOffset(0x54)] public short SelectedPersonaIndex;
@@ -37,15 +30,17 @@ internal struct DisplayTask
     [FieldOffset(0x48)] public nint Inner;
 }
 
+// The Persona status screen. The list at 0xA8 is what it draws, built from the Persona when the screen opens
 [StructLayout(LayoutKind.Explicit)]
-internal struct SkillDisplayState
+internal struct SkillDisplay
 {
-
+    [FieldOffset(0x00)] public nint Persona;
     [FieldOffset(0xA4)] public sbyte SkillCursor;
+    [FieldOffset(0x10A)] public byte NewSkills;
 }
 
-[StructLayout(LayoutKind.Explicit, Size = NativeConstants.PersonaDisplaySkillSize)]
-internal struct PersonaDisplaySkill
+[StructLayout(LayoutKind.Sequential)]
+internal struct DisplayedSkill
 {
-    [FieldOffset(0x02)] public ushort SkillId;
+    private int _a, _b, _c;
 }

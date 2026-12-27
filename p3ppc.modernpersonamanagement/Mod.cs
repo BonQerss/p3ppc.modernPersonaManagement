@@ -6,7 +6,7 @@ namespace p3ppc.modernPersonaManagement;
 
 public sealed class Mod : ModBase
 {
-    private readonly PersonaManagementController? _controller;
+    private readonly SkillReordering? _reordering;
 
     public Mod(ModContext context)
     {
@@ -21,8 +21,7 @@ public sealed class Mod : ModBase
             return;
         }
 
-        _controller = new PersonaManagementController(context.Hooks, context.ModLoader);
-        _controller.Initialise();
+        _reordering = new SkillReordering(context.Hooks, context.ModLoader);
     }
 
     public override void ConfigurationUpdated(Config configuration)

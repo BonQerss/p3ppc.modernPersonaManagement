@@ -1,10 +1,11 @@
 {
   "ModId": "p3ppc.modernPersonaManagement",
-  "ModName": "Modern Persona Management",
-  "ModAuthor": "NORADEX",
+  "ModName": "Skill Reordering",
+  "ModAuthor": "Noradex",
   "ModVersion": "1.0.0",
-  "ModDescription": "Lets you sort your Personas and learned skills from the Persona menu.",
+  "ModDescription": "Reorder your Persona's skills, P5R style.",
   "ModDll": "p3ppc.modernPersonaManagement.dll",
+  "ModIcon": "Preview.png",
   "CanUnload": false,
   "HasExports": false,
   "IsLibrary": false,
@@ -16,5 +17,12 @@
   "OptionalDependencies": [],
   "SupportedAppId": [
     "p3p.exe"
-  ]
+  ],
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 764440
+    }
+  },
+  "ProjectUrl": "https://gamebanana.com/mods/764440"
 }

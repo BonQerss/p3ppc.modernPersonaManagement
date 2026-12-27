@@ -11,11 +11,15 @@
   </PropertyGroup>
   <ItemGroup>
     <Content Include="ModConfig.json"><CopyToOutputDirectory>Always</CopyToOutputDirectory></Content>
+    <Content Include="Preview.png" CopyToOutputDirectory="PreserveNewest" Condition="Exists('Preview.png')" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Reloaded.Mod.Interfaces" Version="2.4.0" ExcludeAssets="runtime" />
     <PackageReference Include="Reloaded.Hooks.Definitions" Version="1.15.0" ExcludeAssets="runtime" />
     <PackageReference Include="Reloaded.Memory.SigScan.ReloadedII.Interfaces" Version="1.2.0" ExcludeAssets="runtime" />
     <PackageReference Include="Reloaded.SharedLib.Hooks" Version="1.9.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\p3ppc.InputLibrary\p3ppc.InputLibrary.Interfaces\p3ppc.InputLibrary.Interfaces.csproj" />
   </ItemGroup>
 </Project>

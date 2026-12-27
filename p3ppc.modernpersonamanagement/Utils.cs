@@ -8,7 +8,7 @@ namespace p3ppc.modernPersonaManagement;
 
 internal static unsafe class Utils
 {
-    private const string Prefix = "[Modern Persona Management]";
+    private const string Prefix = "[Skill Reordering]";
     private static ILogger _logger = null!;
     private static Config _config = null!;
     private static IStartupScanner _startupScanner = null!;
